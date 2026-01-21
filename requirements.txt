@@ -1,0 +1,8 @@
+numpy
+plotly
+polars
+scikit-learn
+requests
+Pillow
+umap-learn
+boto3

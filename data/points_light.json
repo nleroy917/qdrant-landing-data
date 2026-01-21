@@ -1,0 +1,1502 @@
+[
+  {
+    "id": 0,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_0",
+    "file_name": "planets_000.jpg",
+    "x": -3.1176133155822754,
+    "y": 4.443398475646973,
+    "z": -4.430438041687012
+  },
+  {
+    "id": 1,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_1",
+    "file_name": "planets_001.jpg",
+    "x": -2.3807716369628906,
+    "y": 3.0819551944732666,
+    "z": -5.950135707855225
+  },
+  {
+    "id": 2,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_2",
+    "file_name": "planets_002.jpg",
+    "x": -1.3270176649093628,
+    "y": 3.0398781299591064,
+    "z": -5.807861328125
+  },
+  {
+    "id": 3,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_3",
+    "file_name": "planets_003.jpg",
+    "x": -2.6639726161956787,
+    "y": 4.33797550201416,
+    "z": -6.2594404220581055
+  },
+  {
+    "id": 4,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_4",
+    "file_name": "planets_004.jpg",
+    "x": -2.93033504486084,
+    "y": 4.070528507232666,
+    "z": -6.77670431137085
+  },
+  {
+    "id": 5,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_5",
+    "file_name": "planets_005.jpg",
+    "x": -2.5744638442993164,
+    "y": 3.384232759475708,
+    "z": -3.203059673309326
+  },
+  {
+    "id": 6,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_6",
+    "file_name": "planets_006.jpg",
+    "x": -3.5506503582000732,
+    "y": 3.9929676055908203,
+    "z": -3.966540575027466
+  },
+  {
+    "id": 7,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_7",
+    "file_name": "planets_007.jpg",
+    "x": -1.2119123935699463,
+    "y": 2.3024823665618896,
+    "z": -4.969269275665283
+  },
+  {
+    "id": 8,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_8",
+    "file_name": "planets_008.jpg",
+    "x": -2.338949203491211,
+    "y": 2.6575875282287598,
+    "z": -4.255467891693115
+  },
+  {
+    "id": 9,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_9",
+    "file_name": "planets_009.jpg",
+    "x": -2.8739101886749268,
+    "y": 3.8165414333343506,
+    "z": -4.7363152503967285
+  },
+  {
+    "id": 10,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_10",
+    "file_name": "planets_010.jpg",
+    "x": -2.0134682655334473,
+    "y": 3.653848648071289,
+    "z": -5.227828025817871
+  },
+  {
+    "id": 11,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_11",
+    "file_name": "planets_011.jpg",
+    "x": -2.484086751937866,
+    "y": 4.049083232879639,
+    "z": -3.9072301387786865
+  },
+  {
+    "id": 12,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_12",
+    "file_name": "planets_012.jpg",
+    "x": -1.3690776824951172,
+    "y": 3.3166420459747314,
+    "z": -3.9278531074523926
+  },
+  {
+    "id": 13,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_13",
+    "file_name": "planets_013.jpg",
+    "x": -1.144214153289795,
+    "y": 3.465056896209717,
+    "z": -6.682898044586182
+  },
+  {
+    "id": 14,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_14",
+    "file_name": "planets_014.jpg",
+    "x": -1.711726427078247,
+    "y": 4.475067138671875,
+    "z": -3.983919620513916
+  },
+  {
+    "id": 15,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_15",
+    "file_name": "planets_015.jpg",
+    "x": -1.9330363273620605,
+    "y": 3.4910333156585693,
+    "z": -6.981663703918457
+  },
+  {
+    "id": 16,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_16",
+    "file_name": "planets_016.jpg",
+    "x": -1.0957103967666626,
+    "y": 2.7958216667175293,
+    "z": -6.104662895202637
+  },
+  {
+    "id": 17,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_17",
+    "file_name": "planets_017.jpg",
+    "x": -0.7137309908866882,
+    "y": 3.697890043258667,
+    "z": -5.483361721038818
+  },
+  {
+    "id": 18,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_18",
+    "file_name": "planets_018.jpg",
+    "x": -3.0027968883514404,
+    "y": 3.283762216567993,
+    "z": -5.446403503417969
+  },
+  {
+    "id": 19,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_19",
+    "file_name": "planets_019.jpg",
+    "x": -1.9393624067306519,
+    "y": 2.468745708465576,
+    "z": -5.146249771118164
+  },
+  {
+    "id": 20,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_20",
+    "file_name": "planets_020.jpg",
+    "x": -0.9294841885566711,
+    "y": 4.141190052032471,
+    "z": -6.335158824920654
+  },
+  {
+    "id": 21,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_21",
+    "file_name": "planets_021.jpg",
+    "x": -2.395495653152466,
+    "y": 2.5143380165100098,
+    "z": -4.010636806488037
+  },
+  {
+    "id": 22,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_22",
+    "file_name": "planets_022.jpg",
+    "x": -3.0492982864379883,
+    "y": 2.8360157012939453,
+    "z": -3.979290008544922
+  },
+  {
+    "id": 23,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_23",
+    "file_name": "planets_023.jpg",
+    "x": -3.125380516052246,
+    "y": 3.345529556274414,
+    "z": -6.2508440017700195
+  },
+  {
+    "id": 24,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_24",
+    "file_name": "planets_024.jpg",
+    "x": -1.5989396572113037,
+    "y": 4.496253490447998,
+    "z": -5.189157009124756
+  },
+  {
+    "id": 25,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_25",
+    "file_name": "planets_025.jpg",
+    "x": -1.9713176488876343,
+    "y": 3.1380820274353027,
+    "z": -2.8872663974761963
+  },
+  {
+    "id": 26,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_26",
+    "file_name": "planets_026.jpg",
+    "x": -1.9497419595718384,
+    "y": 4.279017925262451,
+    "z": -3.7390379905700684
+  },
+  {
+    "id": 27,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_27",
+    "file_name": "planets_027.jpg",
+    "x": -2.400421142578125,
+    "y": 4.1164631843566895,
+    "z": -6.091065406799316
+  },
+  {
+    "id": 28,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_28",
+    "file_name": "planets_028.jpg",
+    "x": -3.371673107147217,
+    "y": 3.527026653289795,
+    "z": -3.5165979862213135
+  },
+  {
+    "id": 29,
+    "category": "Planets",
+    "color": "#4ECDC4",
+    "name": "Planet_29",
+    "file_name": "planets_029.jpg",
+    "x": -1.451987862586975,
+    "y": 4.4363861083984375,
+    "z": -6.548089027404785
+  },
+  {
+    "id": 30,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_30",
+    "file_name": "galaxies_000.jpg",
+    "x": 5.122511863708496,
+    "y": 1.925828218460083,
+    "z": -1.1580668687820435
+  },
+  {
+    "id": 31,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_31",
+    "file_name": "galaxies_001.jpg",
+    "x": 5.762160778045654,
+    "y": 0.7170949578285217,
+    "z": -0.16060632467269897
+  },
+  {
+    "id": 32,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_32",
+    "file_name": "galaxies_002.jpg",
+    "x": 6.131985664367676,
+    "y": 1.5499502420425415,
+    "z": 1.0589677095413208
+  },
+  {
+    "id": 33,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_33",
+    "file_name": "galaxies_003.jpg",
+    "x": 5.861851692199707,
+    "y": 2.2890799045562744,
+    "z": 0.405132919549942
+  },
+  {
+    "id": 34,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_34",
+    "file_name": "galaxies_004.jpg",
+    "x": 6.10563850402832,
+    "y": 1.2983052730560303,
+    "z": -0.6696075201034546
+  },
+  {
+    "id": 35,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_35",
+    "file_name": "galaxies_005.jpg",
+    "x": 5.712756156921387,
+    "y": 1.244277000427246,
+    "z": 0.5643215775489807
+  },
+  {
+    "id": 36,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_36",
+    "file_name": "galaxies_006.jpg",
+    "x": 6.163701057434082,
+    "y": 1.1891486644744873,
+    "z": -1.3820053339004517
+  },
+  {
+    "id": 37,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_37",
+    "file_name": "galaxies_007.jpg",
+    "x": 5.315432548522949,
+    "y": 2.321892499923706,
+    "z": -0.6269943714141846
+  },
+  {
+    "id": 38,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_38",
+    "file_name": "galaxies_008.jpg",
+    "x": 4.94187593460083,
+    "y": 1.2014926671981812,
+    "z": -1.3077781200408936
+  },
+  {
+    "id": 39,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_39",
+    "file_name": "galaxies_009.jpg",
+    "x": 6.921398162841797,
+    "y": 0.9243967533111572,
+    "z": -0.8205836415290833
+  },
+  {
+    "id": 40,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_40",
+    "file_name": "galaxies_010.jpg",
+    "x": 4.99849796295166,
+    "y": 1.5759681463241577,
+    "z": -0.7357416749000549
+  },
+  {
+    "id": 41,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_41",
+    "file_name": "galaxies_011.jpg",
+    "x": 5.831223487854004,
+    "y": 1.293845772743225,
+    "z": -0.4035630226135254
+  },
+  {
+    "id": 42,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_42",
+    "file_name": "galaxies_012.jpg",
+    "x": 6.404690265655518,
+    "y": 2.0900790691375732,
+    "z": 0.2112438678741455
+  },
+  {
+    "id": 43,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_43",
+    "file_name": "galaxies_013.jpg",
+    "x": 5.41375732421875,
+    "y": 0.590334415435791,
+    "z": -2.3544998168945312
+  },
+  {
+    "id": 44,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_44",
+    "file_name": "galaxies_014.jpg",
+    "x": 5.5539116859436035,
+    "y": 0.12061147391796112,
+    "z": -1.2636685371398926
+  },
+  {
+    "id": 45,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_45",
+    "file_name": "galaxies_015.jpg",
+    "x": 4.8584513664245605,
+    "y": 1.49028742313385,
+    "z": 0.47363024950027466
+  },
+  {
+    "id": 46,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_46",
+    "file_name": "galaxies_016.jpg",
+    "x": 6.691333770751953,
+    "y": 0.26371559500694275,
+    "z": 0.20100383460521698
+  },
+  {
+    "id": 47,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_47",
+    "file_name": "galaxies_017.jpg",
+    "x": 5.938629150390625,
+    "y": -0.19658668339252472,
+    "z": -0.7369617223739624
+  },
+  {
+    "id": 48,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_48",
+    "file_name": "galaxies_018.jpg",
+    "x": 5.149625778198242,
+    "y": 0.8237084746360779,
+    "z": -1.3451213836669922
+  },
+  {
+    "id": 49,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_49",
+    "file_name": "galaxies_019.jpg",
+    "x": 6.714827060699463,
+    "y": 0.7164369821548462,
+    "z": 0.7788798809051514
+  },
+  {
+    "id": 50,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_50",
+    "file_name": "galaxies_020.jpg",
+    "x": 6.074980735778809,
+    "y": -0.015460685826838017,
+    "z": -0.0803973600268364
+  },
+  {
+    "id": 51,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_51",
+    "file_name": "galaxies_021.jpg",
+    "x": 4.9163641929626465,
+    "y": 0.09990156441926956,
+    "z": -0.3032744824886322
+  },
+  {
+    "id": 52,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_52",
+    "file_name": "galaxies_022.jpg",
+    "x": 4.392199516296387,
+    "y": 0.7277467250823975,
+    "z": 0.30530309677124023
+  },
+  {
+    "id": 53,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_53",
+    "file_name": "galaxies_023.jpg",
+    "x": 4.083500862121582,
+    "y": 1.7064567804336548,
+    "z": -1.2980618476867676
+  },
+  {
+    "id": 54,
+    "category": "Galaxies",
+    "color": "#FF6B6B",
+    "name": "Galaxie_54",
+    "file_name": "galaxies_024.jpg",
+    "x": 6.26522159576416,
+    "y": 1.9975736141204834,
+    "z": -1.3505091667175293
+  },
+  {
+    "id": 55,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_55",
+    "file_name": "nebulae_000.jpg",
+    "x": -4.887180328369141,
+    "y": -5.766035079956055,
+    "z": 2.3703267574310303
+  },
+  {
+    "id": 56,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_56",
+    "file_name": "nebulae_001.jpg",
+    "x": -5.484969615936279,
+    "y": -7.242513656616211,
+    "z": -0.15025942027568817
+  },
+  {
+    "id": 57,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_57",
+    "file_name": "nebulae_002.jpg",
+    "x": -6.229907035827637,
+    "y": -6.720600128173828,
+    "z": 1.0023196935653687
+  },
+  {
+    "id": 58,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_58",
+    "file_name": "nebulae_003.jpg",
+    "x": -5.811079978942871,
+    "y": -5.467546463012695,
+    "z": 1.9391926527023315
+  },
+  {
+    "id": 59,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_59",
+    "file_name": "nebulae_004.jpg",
+    "x": -5.2540812492370605,
+    "y": -6.234059810638428,
+    "z": 1.6833075284957886
+  },
+  {
+    "id": 60,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_60",
+    "file_name": "nebulae_005.jpg",
+    "x": -5.533761501312256,
+    "y": -6.3401641845703125,
+    "z": 1.4172676801681519
+  },
+  {
+    "id": 61,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_61",
+    "file_name": "nebulae_006.jpg",
+    "x": -6.342841148376465,
+    "y": -6.337456226348877,
+    "z": 1.3356634378433228
+  },
+  {
+    "id": 62,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_62",
+    "file_name": "nebulae_007.jpg",
+    "x": -6.056623458862305,
+    "y": -7.095376968383789,
+    "z": 2.231304168701172
+  },
+  {
+    "id": 63,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_63",
+    "file_name": "nebulae_008.jpg",
+    "x": -5.1795759201049805,
+    "y": -7.651311874389648,
+    "z": 1.529022216796875
+  },
+  {
+    "id": 64,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_64",
+    "file_name": "nebulae_009.jpg",
+    "x": -5.8900861740112305,
+    "y": -7.462390422821045,
+    "z": 1.0273815393447876
+  },
+  {
+    "id": 65,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_65",
+    "file_name": "nebulae_010.jpg",
+    "x": -5.871621131896973,
+    "y": -6.142811298370361,
+    "z": 2.7333321571350098
+  },
+  {
+    "id": 66,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_66",
+    "file_name": "nebulae_011.jpg",
+    "x": -5.430444717407227,
+    "y": -6.873151779174805,
+    "z": 2.199171543121338
+  },
+  {
+    "id": 67,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_67",
+    "file_name": "nebulae_012.jpg",
+    "x": -5.416367530822754,
+    "y": -6.811193943023682,
+    "z": -0.14068444073200226
+  },
+  {
+    "id": 68,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_68",
+    "file_name": "nebulae_013.jpg",
+    "x": -6.133847236633301,
+    "y": -5.5408124923706055,
+    "z": 1.0120747089385986
+  },
+  {
+    "id": 69,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_69",
+    "file_name": "nebulae_014.jpg",
+    "x": -4.693026065826416,
+    "y": -6.71026086807251,
+    "z": 2.1304574012756348
+  },
+  {
+    "id": 70,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_70",
+    "file_name": "nebulae_015.jpg",
+    "x": -4.656741142272949,
+    "y": -7.028447151184082,
+    "z": 1.1076092720031738
+  },
+  {
+    "id": 71,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_71",
+    "file_name": "nebulae_016.jpg",
+    "x": -4.270522594451904,
+    "y": -6.127519607543945,
+    "z": 1.6643121242523193
+  },
+  {
+    "id": 72,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_72",
+    "file_name": "nebulae_017.jpg",
+    "x": -4.725566387176514,
+    "y": -6.4301886558532715,
+    "z": 0.23851604759693146
+  },
+  {
+    "id": 73,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_73",
+    "file_name": "nebulae_018.jpg",
+    "x": -5.264283180236816,
+    "y": -6.450547218322754,
+    "z": 3.2549357414245605
+  },
+  {
+    "id": 74,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_74",
+    "file_name": "nebulae_019.jpg",
+    "x": -4.82287073135376,
+    "y": -5.26240873336792,
+    "z": 2.3179166316986084
+  },
+  {
+    "id": 75,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_75",
+    "file_name": "nebulae_020.jpg",
+    "x": -4.227343559265137,
+    "y": -5.273155689239502,
+    "z": 1.3767249584197998
+  },
+  {
+    "id": 76,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_76",
+    "file_name": "nebulae_021.jpg",
+    "x": -6.075974941253662,
+    "y": -6.499500274658203,
+    "z": 0.5511669516563416
+  },
+  {
+    "id": 77,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_77",
+    "file_name": "nebulae_022.jpg",
+    "x": -6.731437683105469,
+    "y": -6.200018405914307,
+    "z": 0.15841498970985413
+  },
+  {
+    "id": 78,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_78",
+    "file_name": "nebulae_023.jpg",
+    "x": -5.36706018447876,
+    "y": -5.168596267700195,
+    "z": 1.0682564973831177
+  },
+  {
+    "id": 79,
+    "category": "Nebulae",
+    "color": "#9B59B6",
+    "name": "Nebulae_79",
+    "file_name": "nebulae_024.jpg",
+    "x": -6.728052139282227,
+    "y": -7.0907182693481445,
+    "z": 0.1216035783290863
+  },
+  {
+    "id": 80,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_80",
+    "file_name": "stars_000.jpg",
+    "x": 1.404032826423645,
+    "y": 2.439662456512451,
+    "z": 6.097297191619873
+  },
+  {
+    "id": 81,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_81",
+    "file_name": "stars_001.jpg",
+    "x": -0.37872782349586487,
+    "y": 2.4589507579803467,
+    "z": 6.997470855712891
+  },
+  {
+    "id": 82,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_82",
+    "file_name": "stars_002.jpg",
+    "x": 0.5719545483589172,
+    "y": 2.6859850883483887,
+    "z": 7.156651496887207
+  },
+  {
+    "id": 83,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_83",
+    "file_name": "stars_003.jpg",
+    "x": 0.9992639422416687,
+    "y": 0.8006039261817932,
+    "z": 4.956578254699707
+  },
+  {
+    "id": 84,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_84",
+    "file_name": "stars_004.jpg",
+    "x": 0.527067244052887,
+    "y": 2.6930220127105713,
+    "z": 1.6087045669555664
+  },
+  {
+    "id": 85,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_85",
+    "file_name": "stars_005.jpg",
+    "x": 0.1271161437034607,
+    "y": 2.8045926094055176,
+    "z": 6.026950836181641
+  },
+  {
+    "id": 86,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_86",
+    "file_name": "stars_006.jpg",
+    "x": 0.6127557754516602,
+    "y": 2.392085313796997,
+    "z": 7.565309047698975
+  },
+  {
+    "id": 87,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_87",
+    "file_name": "stars_007.jpg",
+    "x": 0.027255358174443245,
+    "y": 2.9601423740386963,
+    "z": 5.06358528137207
+  },
+  {
+    "id": 88,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_88",
+    "file_name": "stars_008.jpg",
+    "x": 0.42558997869491577,
+    "y": 1.2224187850952148,
+    "z": 5.393233299255371
+  },
+  {
+    "id": 89,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_89",
+    "file_name": "stars_009.jpg",
+    "x": 1.3208825588226318,
+    "y": 2.0339255332946777,
+    "z": 6.357780933380127
+  },
+  {
+    "id": 90,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_90",
+    "file_name": "stars_010.jpg",
+    "x": 0.6181302070617676,
+    "y": 2.4718825817108154,
+    "z": 4.205156326293945
+  },
+  {
+    "id": 91,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_91",
+    "file_name": "stars_011.jpg",
+    "x": 1.0863282680511475,
+    "y": 1.6537392139434814,
+    "z": 6.670087814331055
+  },
+  {
+    "id": 92,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_92",
+    "file_name": "stars_012.jpg",
+    "x": 0.5104224681854248,
+    "y": 1.1904783248901367,
+    "z": 6.930291652679443
+  },
+  {
+    "id": 93,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_93",
+    "file_name": "stars_013.jpg",
+    "x": 0.20467548072338104,
+    "y": 1.813753604888916,
+    "z": 5.6935715675354
+  },
+  {
+    "id": 94,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_94",
+    "file_name": "stars_014.jpg",
+    "x": -0.19486838579177856,
+    "y": 2.1680150032043457,
+    "z": 6.993403434753418
+  },
+  {
+    "id": 95,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_95",
+    "file_name": "stars_015.jpg",
+    "x": 1.5180835723876953,
+    "y": 1.2757298946380615,
+    "z": 5.85274600982666
+  },
+  {
+    "id": 96,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_96",
+    "file_name": "stars_016.jpg",
+    "x": -0.3828834891319275,
+    "y": 2.013878345489502,
+    "z": 4.453009605407715
+  },
+  {
+    "id": 97,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_97",
+    "file_name": "stars_017.jpg",
+    "x": 0.3290577232837677,
+    "y": 1.4927459955215454,
+    "z": 3.564864158630371
+  },
+  {
+    "id": 98,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_98",
+    "file_name": "stars_018.jpg",
+    "x": 1.4193179607391357,
+    "y": 2.336215019226074,
+    "z": 4.943197727203369
+  },
+  {
+    "id": 99,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_99",
+    "file_name": "stars_019.jpg",
+    "x": -0.31190863251686096,
+    "y": 1.3702261447906494,
+    "z": 6.036810398101807
+  },
+  {
+    "id": 100,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_100",
+    "file_name": "stars_020.jpg",
+    "x": 0.30644747614860535,
+    "y": 2.506082534790039,
+    "z": 5.904665946960449
+  },
+  {
+    "id": 101,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_101",
+    "file_name": "stars_021.jpg",
+    "x": 0.19546817243099213,
+    "y": 1.355884313583374,
+    "z": 7.229198455810547
+  },
+  {
+    "id": 102,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_102",
+    "file_name": "stars_022.jpg",
+    "x": -0.1364278644323349,
+    "y": 1.9983729124069214,
+    "z": 7.858273029327393
+  },
+  {
+    "id": 103,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_103",
+    "file_name": "stars_023.jpg",
+    "x": 1.1243377923965454,
+    "y": 3.1888153553009033,
+    "z": 5.375832557678223
+  },
+  {
+    "id": 104,
+    "category": "Stars",
+    "color": "#F39C12",
+    "name": "Star_104",
+    "file_name": "stars_024.jpg",
+    "x": 0.07039579749107361,
+    "y": 2.4042115211486816,
+    "z": 4.385255336761475
+  },
+  {
+    "id": 105,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_105",
+    "file_name": "moons_000.jpg",
+    "x": 0.6240719556808472,
+    "y": -2.9506356716156006,
+    "z": -0.21884384751319885
+  },
+  {
+    "id": 106,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_106",
+    "file_name": "moons_001.jpg",
+    "x": 2.019483804702759,
+    "y": -1.5383535623550415,
+    "z": 0.2443971335887909
+  },
+  {
+    "id": 107,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_107",
+    "file_name": "moons_002.jpg",
+    "x": 0.7005383372306824,
+    "y": -1.7004907131195068,
+    "z": 0.2217867523431778
+  },
+  {
+    "id": 108,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_108",
+    "file_name": "moons_003.jpg",
+    "x": 2.982847213745117,
+    "y": -0.4818674623966217,
+    "z": 0.08471701294183731
+  },
+  {
+    "id": 109,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_109",
+    "file_name": "moons_004.jpg",
+    "x": -1.432627558708191,
+    "y": -3.415053129196167,
+    "z": 0.010087809525430202
+  },
+  {
+    "id": 110,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_110",
+    "file_name": "moons_005.jpg",
+    "x": 2.059279441833496,
+    "y": -1.7515852451324463,
+    "z": 0.737576961517334
+  },
+  {
+    "id": 111,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_111",
+    "file_name": "moons_006.jpg",
+    "x": 1.8252464532852173,
+    "y": -2.8053619861602783,
+    "z": -0.05570703372359276
+  },
+  {
+    "id": 112,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_112",
+    "file_name": "moons_007.jpg",
+    "x": -0.4081609845161438,
+    "y": -2.2897415161132812,
+    "z": -0.05079264938831329
+  },
+  {
+    "id": 113,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_113",
+    "file_name": "moons_008.jpg",
+    "x": 1.8224132061004639,
+    "y": -3.454960346221924,
+    "z": 0.5774820446968079
+  },
+  {
+    "id": 114,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_114",
+    "file_name": "moons_009.jpg",
+    "x": 0.8677996397018433,
+    "y": -2.3335623741149902,
+    "z": 0.31829777359962463
+  },
+  {
+    "id": 115,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_115",
+    "file_name": "moons_010.jpg",
+    "x": 1.2325403690338135,
+    "y": -1.9549235105514526,
+    "z": -1.0374830961227417
+  },
+  {
+    "id": 116,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_116",
+    "file_name": "moons_011.jpg",
+    "x": 1.3146077394485474,
+    "y": -3.129146099090576,
+    "z": -1.0664267539978027
+  },
+  {
+    "id": 117,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_117",
+    "file_name": "moons_012.jpg",
+    "x": 0.8547639846801758,
+    "y": -3.656384229660034,
+    "z": 1.3347264528274536
+  },
+  {
+    "id": 118,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_118",
+    "file_name": "moons_013.jpg",
+    "x": 1.2148914337158203,
+    "y": -3.802642822265625,
+    "z": -0.36131322383880615
+  },
+  {
+    "id": 119,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_119",
+    "file_name": "moons_014.jpg",
+    "x": -0.10908067226409912,
+    "y": -2.517568588256836,
+    "z": 0.5784485340118408
+  },
+  {
+    "id": 120,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_120",
+    "file_name": "moons_015.jpg",
+    "x": 0.6044918298721313,
+    "y": -2.669130563735962,
+    "z": 2.0798654556274414
+  },
+  {
+    "id": 121,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_121",
+    "file_name": "moons_016.jpg",
+    "x": 1.3454492092132568,
+    "y": -2.0984044075012207,
+    "z": 1.402345895767212
+  },
+  {
+    "id": 122,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_122",
+    "file_name": "moons_017.jpg",
+    "x": -0.036521900445222855,
+    "y": -2.7313289642333984,
+    "z": -0.9292900562286377
+  },
+  {
+    "id": 123,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_123",
+    "file_name": "moons_018.jpg",
+    "x": 1.2831189632415771,
+    "y": -2.518826961517334,
+    "z": -0.2034233808517456
+  },
+  {
+    "id": 124,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_124",
+    "file_name": "moons_019.jpg",
+    "x": 2.8296167850494385,
+    "y": -2.8194291591644287,
+    "z": 1.1118839979171753
+  },
+  {
+    "id": 125,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_125",
+    "file_name": "moons_020.jpg",
+    "x": 0.8533837199211121,
+    "y": -2.461684226989746,
+    "z": 1.8116158246994019
+  },
+  {
+    "id": 126,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_126",
+    "file_name": "moons_021.jpg",
+    "x": 0.19081047177314758,
+    "y": -1.5132272243499756,
+    "z": -1.1681838035583496
+  },
+  {
+    "id": 127,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_127",
+    "file_name": "moons_022.jpg",
+    "x": 2.6414825916290283,
+    "y": -2.9727020263671875,
+    "z": 0.3093675971031189
+  },
+  {
+    "id": 128,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_128",
+    "file_name": "moons_023.jpg",
+    "x": 1.6472301483154297,
+    "y": -3.177370548248291,
+    "z": 1.7663936614990234
+  },
+  {
+    "id": 129,
+    "category": "Moons",
+    "color": "#3498DB",
+    "name": "Moon_129",
+    "file_name": "moons_024.jpg",
+    "x": 1.3115109205245972,
+    "y": -2.0573158264160156,
+    "z": -0.7935633063316345
+  },
+  {
+    "id": 130,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_130",
+    "file_name": "asteroids_000.jpg",
+    "x": 1.1446036100387573,
+    "y": 1.121626377105713,
+    "z": -0.6713505983352661
+  },
+  {
+    "id": 131,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_131",
+    "file_name": "asteroids_001.jpg",
+    "x": 0.9037653803825378,
+    "y": 0.7800066471099854,
+    "z": -2.9216973781585693
+  },
+  {
+    "id": 132,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_132",
+    "file_name": "asteroids_002.jpg",
+    "x": 0.550825297832489,
+    "y": 1.7392702102661133,
+    "z": 0.9413530826568604
+  },
+  {
+    "id": 133,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_133",
+    "file_name": "asteroids_003.jpg",
+    "x": 1.7427849769592285,
+    "y": 1.6628155708312988,
+    "z": -2.6017448902130127
+  },
+  {
+    "id": 134,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_134",
+    "file_name": "asteroids_004.jpg",
+    "x": 0.5770639777183533,
+    "y": 2.9009740352630615,
+    "z": -0.9718221426010132
+  },
+  {
+    "id": 135,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_135",
+    "file_name": "asteroids_005.jpg",
+    "x": 0.6522921919822693,
+    "y": 1.8306841850280762,
+    "z": -0.866102397441864
+  },
+  {
+    "id": 136,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_136",
+    "file_name": "asteroids_006.jpg",
+    "x": 1.004204511642456,
+    "y": 2.452479362487793,
+    "z": -2.231888771057129
+  },
+  {
+    "id": 137,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_137",
+    "file_name": "asteroids_007.jpg",
+    "x": -0.7788900136947632,
+    "y": 2.636636734008789,
+    "z": -2.498974084854126
+  },
+  {
+    "id": 138,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_138",
+    "file_name": "asteroids_008.jpg",
+    "x": 2.1788277626037598,
+    "y": 2.3796467781066895,
+    "z": -0.6667589545249939
+  },
+  {
+    "id": 139,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_139",
+    "file_name": "asteroids_009.jpg",
+    "x": 2.1668288707733154,
+    "y": 0.9083311557769775,
+    "z": -0.8369519710540771
+  },
+  {
+    "id": 140,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_140",
+    "file_name": "asteroids_010.jpg",
+    "x": 1.9218024015426636,
+    "y": 0.59245765209198,
+    "z": -0.024965127930045128
+  },
+  {
+    "id": 141,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_141",
+    "file_name": "asteroids_011.jpg",
+    "x": 0.8008471727371216,
+    "y": 2.6131532192230225,
+    "z": 0.05150996521115303
+  },
+  {
+    "id": 142,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_142",
+    "file_name": "asteroids_012.jpg",
+    "x": 0.3876381814479828,
+    "y": 0.15982948243618011,
+    "z": -2.4266622066497803
+  },
+  {
+    "id": 143,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_143",
+    "file_name": "asteroids_013.jpg",
+    "x": 0.5823925733566284,
+    "y": 1.2690509557724,
+    "z": -2.1698567867279053
+  },
+  {
+    "id": 144,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_144",
+    "file_name": "asteroids_014.jpg",
+    "x": 1.313341498374939,
+    "y": 1.844907283782959,
+    "z": 1.2795065641403198
+  },
+  {
+    "id": 145,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_145",
+    "file_name": "asteroids_015.jpg",
+    "x": 0.7663297653198242,
+    "y": 2.3481171131134033,
+    "z": -0.7905114889144897
+  },
+  {
+    "id": 146,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_146",
+    "file_name": "asteroids_016.jpg",
+    "x": 2.4335222244262695,
+    "y": 1.8330740928649902,
+    "z": -1.7808256149291992
+  },
+  {
+    "id": 147,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_147",
+    "file_name": "asteroids_017.jpg",
+    "x": 1.912381887435913,
+    "y": 1.8825061321258545,
+    "z": -0.223969504237175
+  },
+  {
+    "id": 148,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_148",
+    "file_name": "asteroids_018.jpg",
+    "x": 0.19226036965847015,
+    "y": 2.5331666469573975,
+    "z": -0.3641636073589325
+  },
+  {
+    "id": 149,
+    "category": "Asteroids",
+    "color": "#95A5A6",
+    "name": "Asteroid_149",
+    "file_name": "asteroids_019.jpg",
+    "x": -0.3062845766544342,
+    "y": 2.907482385635376,
+    "z": -0.6339586973190308
+  }
+]
