@@ -4,5 +4,5 @@ polars
 scikit-learn
 requests
 Pillow
-umap-learn==0.5.7
+umap-learn==0.5.8
 boto3
